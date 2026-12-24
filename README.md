@@ -92,7 +92,7 @@ swarmvault mint agent1 --scope read --scope write
 swarmvault store db_password "s3cr3t-value"
 
 # Check what the redactor catches in your logs
-swarmvault redact-check "connecting with api_key=sk_live_abc123xyz789012345"
+swarmvault redact-check "connecting with api_key=sk_live_example_key_here"
 
 # Rotate a secret to a fresh random value
 swarmvault rotate db_password
